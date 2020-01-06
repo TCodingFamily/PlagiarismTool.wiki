@@ -1,6 +1,6 @@
 # PlagiarismTool
 
-This tool will help any student or professional easily verify their documents for plagiarism or not to mitigate the possibility with ease. 
+This tool will help any student or professional easily verify their documents for plagiarism or not with ease. 
 
 **There are a few things needed for this to work:**
 
